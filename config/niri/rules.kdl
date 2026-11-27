@@ -86,6 +86,7 @@ window-rule {
 window-rule {
     match app-id="Audacity4" title="Preferences"
     match app-id="^resolve(-real)?$" title="^Preferences$"
+    match title="^Steam ARM64 Helper$"
     open-floating false
 }
 
