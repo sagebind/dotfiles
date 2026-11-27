@@ -1,0 +1,16 @@
+#nav-bar {
+    border-top: 0px !important;
+}
+
+#tabbrowser-arrowscrollbox {
+    padding-left: 12px !important;
+}
+
+.tab-background {
+    margin-bottom: 0px !important;
+    border-radius: 9px 9px 0px 0px !important;
+}
+
+.tab-content {
+    margin-top: 8px !important;
+}

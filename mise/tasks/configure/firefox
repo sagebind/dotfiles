@@ -1,0 +1,10 @@
+#!/usr/bin/env fish
+
+type -fq firefox
+  or exit 0
+
+set -l profile_dir $HOME/.config/mozilla/firefox/*.default-release
+set -l dotfiles_root (path dirname (path dirname (path dirname (status dirname))))
+
+mkdir -p $profile_dir/chrome
+ln -s $dotfiles_root/config/firefox/userChrome.css $profile_dir/chrome/userChrome.css
