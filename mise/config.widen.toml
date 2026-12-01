@@ -1,8 +1,11 @@
 [bootstrap.packages]
-# Get a newer Bash version needed for running some scripts
-"brew-cask:1password-cli" = "latest"
+"brew-cask:1password-cli" = {
+    version = "latest",
+    appdir = "/Applications",
+}
 "brew-cask:gram" = "latest"
 "brew-cask:sequel-ace" = "latest"
+# Get a newer Bash version needed for running some scripts
 "brew:bash" = "latest"
 # "brew:widen/brew/slipway" = "latest"
 
