@@ -1,7 +1,7 @@
 [env]
 AWS_PAGER = ""
-AWS_VAULT_BACKEND = "file"
 AWS_VAULT_PROMPT = "osascript"
+MISE_BREW_CASK_OPT_APPDIR = "{{ env.HOME }}/Applications"
 OPENSPEC_TELEMETRY = "0"
 
 [tools]
