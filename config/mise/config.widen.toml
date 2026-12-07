@@ -6,11 +6,12 @@ OPENSPEC_TELEMETRY = "0"
 
 [tools]
 "age" = "latest"
-"aws-vault" = "latest"
+aws-vault = "7.17.0"
 "github:buildkite/cli" = "latest"
 "nono" = "latest"
 "npm:@fission-ai/openspec" = "latest"
 "pipx:yubikey-manager" = "latest"
+s5cmd = "2.3.0"
 
 [tools."http:helm2"]
 version = "2.16.2"
