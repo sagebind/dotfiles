@@ -1,12 +1,10 @@
 [env]
 AWS_PAGER = ""
-AWS_VAULT_PROMPT = "osascript"
 MISE_BREW_CASK_OPT_APPDIR = "{{ env.HOME }}/Applications"
 OPENSPEC_TELEMETRY = "0"
 
 [tools]
-"age" = "latest"
-aws-vault = "7.17.0"
+aws-vault = "latest"
 "github:buildkite/cli" = "latest"
 "nono" = "latest"
 "npm:@fission-ai/openspec" = "latest"
@@ -21,5 +19,7 @@ rename_exe = "helm2"
 os = ["macos"]
 
 [tasks.aws-credential-process]
-env.AWS_VAULT_FILE_PASSPHRASE = "op://Employee/aws-vault keychain/password"
-run = 'op run -- aws-vault exec aws-users --duration 10h --json'
+env.AWS_VAULT_BACKEND = "op-desktop"
+env.AWS_VAULT_OP_DESKTOP_ACCOUNT_ID = "op://Employee/1Password Desktop Account ID/credential"
+env.AWS_VAULT_OP_VAULT_ID = "op://Employee/1Password Employee Vault ID/credential"
+run = 'op run -- aws-vault --prompt=osascript export --no-session --format=json aws-users'
