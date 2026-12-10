@@ -11,3 +11,9 @@
 
 # [bootstrap.brew.taps]
 # "widen/brew" = "git@github.com:Widen/brew"
+
+# Set the mise env globally, so even GUI apps will see it.
+[bootstrap.macos.launchd.agents.mise-env]
+program = "/bin/launchctl"
+args = ["setenv", "MISE_ENV", "widen"]
+run_at_load = true
