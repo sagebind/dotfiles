@@ -1,5 +1,6 @@
 [env]
 AWS_PAGER = ""
+AWS_VAULT_BIOMETRICS = "true"
 MISE_BREW_CASK_OPT_APPDIR = "{{ env.HOME }}/Applications"
 OPENSPEC_TELEMETRY = "0"
 
@@ -19,7 +20,4 @@ rename_exe = "helm2"
 os = ["macos"]
 
 [tasks.aws-credential-process]
-env.AWS_VAULT_BACKEND = "op-desktop"
-env.AWS_VAULT_OP_DESKTOP_ACCOUNT_ID = "op://Employee/1Password Desktop Account ID/credential"
-env.AWS_VAULT_OP_VAULT_ID = "op://Employee/1Password Employee Vault ID/credential"
-run = 'op run -- aws-vault --prompt=osascript export --no-session --format=json aws-users'
+run = "aws-vault --prompt=osascript export --format=json aws-users"
