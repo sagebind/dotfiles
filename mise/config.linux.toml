@@ -80,6 +80,7 @@ env = [
 "dnf:rclone" = "latest"
 "dnf:satty" = "latest"
 "dnf:seafile-client" = "latest"
+"dnf:seahorse" = "latest"
 "dnf:socat" = "latest"
 "dnf:solaar" = "latest"
 "dnf:sox" = "latest"
