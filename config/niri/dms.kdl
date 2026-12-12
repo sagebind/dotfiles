@@ -1,3 +1,4 @@
+include "dms/outputs.kdl"
 include "dms/alttab.kdl"
 include "dms/cursor.kdl"
 include "dms/wpblur.kdl"
