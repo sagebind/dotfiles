@@ -1,7 +1,11 @@
 [user]
     email = me@stephencoakley.com
     name  = Stephen M. Coakley
-    signingkey = 494C4FC0
+    signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICYHRMShErB8U61dKKh5RgO7QTdnvWbo/zpd4fCnnIw5
+[gpg]
+    format = ssh
+[commit]
+    gpgsign = true
 [core]
     excludesfile = ~/.config/git/ignore
 [init]
