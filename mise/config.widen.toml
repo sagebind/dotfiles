@@ -17,3 +17,28 @@
 program = "/bin/launchctl"
 args = ["setenv", "MISE_ENV", "widen"]
 run_at_load = true
+
+# Apply macOS global proxy config as environment variables for programs that
+# don't read the system settings.
+[bootstrap.macos.launchd.agents.zscaler-proxy-env]
+program = "/bin/sh"
+args = [
+    "-c",
+    '''
+port=$(/usr/sbin/scutil --proxy | /usr/bin/sed -n 's|.*ProxyAutoConfigURLString : http://127\.0\.0\.1:\([0-9][0-9]*\)/.*|\1|p')
+if [ -n "$port" ]; then
+    for var in HTTP_PROXY HTTPS_PROXY; do
+        /bin/launchctl setenv "$var" "http://127.0.0.1:$port"
+    done
+    /bin/launchctl setenv NO_PROXY "localhost,127.0.0.1"
+else
+    for var in HTTP_PROXY HTTPS_PROXY NO_PROXY; do
+        /bin/launchctl unsetenv "$var"
+    done
+fi
+''',
+]
+run_at_load = true
+start_interval = 60
+stdout_path = "~/Library/Logs/zscaler-proxy-env.log"
+stderr_path = "~/Library/Logs/zscaler-proxy-env.err.log"

@@ -20,4 +20,4 @@ rename_exe = "helm2"
 os = ["macos"]
 
 [tasks.aws-credential-process]
-run = "aws-vault --prompt=osascript export --format=json aws-users"
+run = "aws-vault --prompt=osascript export --duration=6h --format=json aws-users"
