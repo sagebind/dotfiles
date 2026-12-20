@@ -3,6 +3,8 @@ coolercontrol.copr = "codifryed/CoolerControl"
 coolercontrol-plugins.copr = "sagebind/coolercontrol-plugins"
 
 [bootstrap.packages]
+# Firmware for enabling hardware accelerated video.
+"dnf:avd-fw" = "latest"
 "dnf:coolercontrol" = "latest"
 "dnf:fuse" = "latest"
 "dnf:macsmc-fans-cc-plugin" = "latest"
