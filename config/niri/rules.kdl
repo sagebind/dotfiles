@@ -1,6 +1,7 @@
 // Add a shadow to the app launcher.
 layer-rule {
     match namespace="^vicinae$"
+    match namespace="^vicinae-zone$"
     shadow {
         on
         spread 1000
