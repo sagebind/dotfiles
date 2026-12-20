@@ -10,13 +10,13 @@
     headset_per_zone_lighting, headset-signature-startup, headset-signature-shutdown, headset-signature-passive, logivoice-nr-state, logivoice-ng-state,
     logivoice-comp-state, logivoice-deesser-state, logivoice-depopper-state, logivoice-limiter-state, logivoice-hpf-state, speed-change]
   _battery: 4096
-  _config_cookie: [62, 130]
+  _config_cookie: [216, 1]
   _modelId: B015405E0000
-  _sensitive: {change-host: false, divert-keys: true, hires-scroll-mode: ignore, hires-smooth-invert: ignore, hires-smooth-resolution: ignore, persistent-remappable-keys: true,
+  _sensitive: {change-host: false, divert-keys: ignore, hires-scroll-mode: ignore, hires-smooth-invert: ignore, hires-smooth-resolution: ignore, persistent-remappable-keys: false,
     reprogrammable-keys: false}
   _unitId: 4088E09F
   change-host: null
-  divert-keys: {82: 0, 83: 0, 86: 0, 91: 0, 93: 0, 208: 2}
+  divert-keys: {82: 0, 83: 0, 86: 0, 91: 1, 93: 1, 208: 2}
   hires-scroll-mode: false
   hires-smooth-invert: false
   hires-smooth-resolution: true
