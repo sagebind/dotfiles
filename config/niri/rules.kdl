@@ -198,9 +198,11 @@ window-rule {
     open-floating true
 }
 
-// Terminal
+// Apps that support and will make use of background blur. Only apply this to
+// apps that use transparency, since adding it to every window uses more CPU.
 window-rule {
     match app-id="kitty"
+    match app-id="org.mozilla.firefox" // with userChrome.css
     draw-border-with-background false
     background-effect {
         blur true
