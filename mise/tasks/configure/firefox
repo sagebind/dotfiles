@@ -3,7 +3,7 @@
 type -fq firefox
   or exit 0
 
-set -l profile_dir $HOME/.config/mozilla/firefox/*.default-release
+set -l profile_dir $HOME/{.config/mozilla,.mozilla}/firefox/*.default-release
 set -l dotfiles_root (path dirname (path dirname (path dirname (status dirname))))
 
 mkdir -p $profile_dir/chrome
