@@ -6,6 +6,9 @@ body {
 body:-moz-window-inactive {
     background-color: color-mix(in srgb, var(--toolbox-background-color-inactive) 60%, transparent) !important;
 }
+:root[privatebrowsingmode="temporary"] body {
+    background-color: rgba(36, 17, 55, 0.8) !important;
+}
 
 #nav-bar {
     border-top: 0px !important;
